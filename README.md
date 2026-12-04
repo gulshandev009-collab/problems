@@ -6,10 +6,12 @@
 |  |
 | ------- |
 | [0925-long-pressed-name](https://github.com/gulshandev009-collab/problems/tree/master/0925-long-pressed-name) |
+| [3884-first-matching-character-from-both-ends](https://github.com/gulshandev009-collab/problems/tree/master/3884-first-matching-character-from-both-ends) |
 ## String
 |  |
 | ------- |
 | [0925-long-pressed-name](https://github.com/gulshandev009-collab/problems/tree/master/0925-long-pressed-name) |
+| [3884-first-matching-character-from-both-ends](https://github.com/gulshandev009-collab/problems/tree/master/3884-first-matching-character-from-both-ends) |
 ## Array
 |  |
 | ------- |
