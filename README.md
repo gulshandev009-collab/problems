@@ -10,4 +10,12 @@
 |  |
 | ------- |
 | [0925-long-pressed-name](https://github.com/gulshandev009-collab/problems/tree/master/0925-long-pressed-name) |
+## Array
+|  |
+| ------- |
+| [1480-running-sum-of-1d-array](https://github.com/gulshandev009-collab/problems/tree/master/1480-running-sum-of-1d-array) |
+## Prefix Sum
+|  |
+| ------- |
+| [1480-running-sum-of-1d-array](https://github.com/gulshandev009-collab/problems/tree/master/1480-running-sum-of-1d-array) |
 <!---LeetCode Topics End-->
