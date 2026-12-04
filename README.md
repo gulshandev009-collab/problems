@@ -1,1 +1,13 @@
 # Competitive Programming Solution
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Two Pointers
+|  |
+| ------- |
+| [0925-long-pressed-name](https://github.com/gulshandev009-collab/problems/tree/master/0925-long-pressed-name) |
+## String
+|  |
+| ------- |
+| [0925-long-pressed-name](https://github.com/gulshandev009-collab/problems/tree/master/0925-long-pressed-name) |
+<!---LeetCode Topics End-->
