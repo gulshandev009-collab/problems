@@ -18,11 +18,13 @@
 | [0645-set-mismatch](https://github.com/gulshandev009-collab/problems/tree/master/0645-set-mismatch) |
 | [0724-find-pivot-index](https://github.com/gulshandev009-collab/problems/tree/master/0724-find-pivot-index) |
 | [1480-running-sum-of-1d-array](https://github.com/gulshandev009-collab/problems/tree/master/1480-running-sum-of-1d-array) |
+| [3028-ant-on-the-boundary](https://github.com/gulshandev009-collab/problems/tree/master/3028-ant-on-the-boundary) |
 ## Prefix Sum
 |  |
 | ------- |
 | [0724-find-pivot-index](https://github.com/gulshandev009-collab/problems/tree/master/0724-find-pivot-index) |
 | [1480-running-sum-of-1d-array](https://github.com/gulshandev009-collab/problems/tree/master/1480-running-sum-of-1d-array) |
+| [3028-ant-on-the-boundary](https://github.com/gulshandev009-collab/problems/tree/master/3028-ant-on-the-boundary) |
 ## Hash Table
 |  |
 | ------- |
@@ -35,4 +37,8 @@
 |  |
 | ------- |
 | [0645-set-mismatch](https://github.com/gulshandev009-collab/problems/tree/master/0645-set-mismatch) |
+## Simulation
+|  |
+| ------- |
+| [3028-ant-on-the-boundary](https://github.com/gulshandev009-collab/problems/tree/master/3028-ant-on-the-boundary) |
 <!---LeetCode Topics End-->
