@@ -19,6 +19,7 @@
 | [0724-find-pivot-index](https://github.com/gulshandev009-collab/problems/tree/master/0724-find-pivot-index) |
 | [1480-running-sum-of-1d-array](https://github.com/gulshandev009-collab/problems/tree/master/1480-running-sum-of-1d-array) |
 | [1732-find-the-highest-altitude](https://github.com/gulshandev009-collab/problems/tree/master/1732-find-the-highest-altitude) |
+| [2256-minimum-average-difference](https://github.com/gulshandev009-collab/problems/tree/master/2256-minimum-average-difference) |
 | [3028-ant-on-the-boundary](https://github.com/gulshandev009-collab/problems/tree/master/3028-ant-on-the-boundary) |
 ## Prefix Sum
 |  |
@@ -26,6 +27,7 @@
 | [0724-find-pivot-index](https://github.com/gulshandev009-collab/problems/tree/master/0724-find-pivot-index) |
 | [1480-running-sum-of-1d-array](https://github.com/gulshandev009-collab/problems/tree/master/1480-running-sum-of-1d-array) |
 | [1732-find-the-highest-altitude](https://github.com/gulshandev009-collab/problems/tree/master/1732-find-the-highest-altitude) |
+| [2256-minimum-average-difference](https://github.com/gulshandev009-collab/problems/tree/master/2256-minimum-average-difference) |
 | [3028-ant-on-the-boundary](https://github.com/gulshandev009-collab/problems/tree/master/3028-ant-on-the-boundary) |
 ## Hash Table
 |  |
