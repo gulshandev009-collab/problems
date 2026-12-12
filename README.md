@@ -22,6 +22,7 @@
 | [1732-find-the-highest-altitude](https://github.com/gulshandev009-collab/problems/tree/master/1732-find-the-highest-altitude) |
 | [2256-minimum-average-difference](https://github.com/gulshandev009-collab/problems/tree/master/2256-minimum-average-difference) |
 | [3028-ant-on-the-boundary](https://github.com/gulshandev009-collab/problems/tree/master/3028-ant-on-the-boundary) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/gulshandev009-collab/problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -44,8 +45,17 @@
 |  |
 | ------- |
 | [0645-set-mismatch](https://github.com/gulshandev009-collab/problems/tree/master/0645-set-mismatch) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/gulshandev009-collab/problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Simulation
 |  |
 | ------- |
 | [3028-ant-on-the-boundary](https://github.com/gulshandev009-collab/problems/tree/master/3028-ant-on-the-boundary) |
+## Math
+|  |
+| ------- |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/gulshandev009-collab/problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+## Greedy
+|  |
+| ------- |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/gulshandev009-collab/problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 <!---LeetCode Topics End-->
