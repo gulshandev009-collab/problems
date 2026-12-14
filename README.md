@@ -10,12 +10,14 @@
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/gulshandev009-collab/problems/tree/master/0014-longest-common-prefix) |
 | [0925-long-pressed-name](https://github.com/gulshandev009-collab/problems/tree/master/0925-long-pressed-name) |
 | [1844-replace-all-digits-with-characters](https://github.com/gulshandev009-collab/problems/tree/master/1844-replace-all-digits-with-characters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/gulshandev009-collab/problems/tree/master/3884-first-matching-character-from-both-ends) |
 ## Array
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/gulshandev009-collab/problems/tree/master/0014-longest-common-prefix) |
 | [0645-set-mismatch](https://github.com/gulshandev009-collab/problems/tree/master/0645-set-mismatch) |
 | [0724-find-pivot-index](https://github.com/gulshandev009-collab/problems/tree/master/0724-find-pivot-index) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/gulshandev009-collab/problems/tree/master/0974-subarray-sums-divisible-by-k) |
@@ -59,4 +61,8 @@
 |  |
 | ------- |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/gulshandev009-collab/problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/gulshandev009-collab/problems/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
