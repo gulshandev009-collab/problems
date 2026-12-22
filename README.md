@@ -13,6 +13,7 @@
 | [0014-longest-common-prefix](https://github.com/gulshandev009-collab/problems/tree/master/0014-longest-common-prefix) |
 | [0925-long-pressed-name](https://github.com/gulshandev009-collab/problems/tree/master/0925-long-pressed-name) |
 | [1844-replace-all-digits-with-characters](https://github.com/gulshandev009-collab/problems/tree/master/1844-replace-all-digits-with-characters) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/gulshandev009-collab/problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/gulshandev009-collab/problems/tree/master/3884-first-matching-character-from-both-ends) |
 ## Array
 |  |
@@ -42,6 +43,7 @@
 | ------- |
 | [0645-set-mismatch](https://github.com/gulshandev009-collab/problems/tree/master/0645-set-mismatch) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/gulshandev009-collab/problems/tree/master/0974-subarray-sums-divisible-by-k) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/gulshandev009-collab/problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -50,6 +52,7 @@
 |  |
 | ------- |
 | [0645-set-mismatch](https://github.com/gulshandev009-collab/problems/tree/master/0645-set-mismatch) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/gulshandev009-collab/problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/gulshandev009-collab/problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Simulation
 |  |
@@ -62,9 +65,14 @@
 ## Greedy
 |  |
 | ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/gulshandev009-collab/problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/gulshandev009-collab/problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Trie
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/gulshandev009-collab/problems/tree/master/0014-longest-common-prefix) |
+## Counting
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/gulshandev009-collab/problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 <!---LeetCode Topics End-->
